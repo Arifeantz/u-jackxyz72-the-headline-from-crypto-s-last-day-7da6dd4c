@@ -12,7 +12,7 @@ const HEADLINE =
 
 // Obituary form: death notice (dates + price), cause (the 45-hour plunge),
 // survivors (the liquidated), and the sting (the Lambo nobody can move).
-// 151 characters, one line, no explanation — the headline is the whole joke.
+// 147 characters, one line, no explanation — the headline is the whole joke.
 
 mkdirSync("/output", { recursive: true });
 writeFileSync("/output/entry.txt", HEADLINE + "\n", "utf8");
